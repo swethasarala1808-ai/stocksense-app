@@ -1,5 +1,5 @@
 {
- "updated": "02 Dec 2026, 03:09 AM IST",
+ "updated": "02 Dec 2026, 04:31 AM IST",
  "picks": [
   {
    "ticker": "TCS",
@@ -375,6 +375,20 @@
    ]
   },
   {
+   "ticker": "IDFCFIRSTB",
+   "price": 88.97,
+   "score": 60,
+   "rsi": 68.8,
+   "vol_ratio": 1.38,
+   "target": 95.84,
+   "stoploss": 85.54,
+   "reasons": [
+    "Price 88.97 above 50-day average 80.26 (uptrend)",
+    "20-day average is above 50-day average",
+    "Volume 1.4x the 20-day average"
+   ]
+  },
+  {
    "ticker": "IRFC",
    "price": 82.88,
    "score": 60,
@@ -414,21 +428,6 @@
     "Price 874.30 above 50-day average 747.05 (uptrend)",
     "20-day average is above 50-day average",
     "RSI 73.6: overbought, risk of pullback",
-    "MACD histogram positive and rising"
-   ]
-  },
-  {
-   "ticker": "ICICIBANK",
-   "price": 1685.1,
-   "score": 45,
-   "rsi": 70.5,
-   "vol_ratio": 1.19,
-   "target": 1804.59,
-   "stoploss": 1625.36,
-   "reasons": [
-    "Price 1685.10 above 50-day average 1436.41 (uptrend)",
-    "20-day average is above 50-day average",
-    "RSI 70.5: overbought, risk of pullback",
     "MACD histogram positive and rising"
    ]
   },
