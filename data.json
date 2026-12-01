@@ -1,5 +1,5 @@
 {
- "updated": "30 Nov 2026, 09:32 PM IST",
+ "updated": "02 Dec 2026, 03:09 AM IST",
  "picks": [
   {
    "ticker": "TCS",
@@ -54,7 +54,7 @@
    "price": 410.65,
    "score": 100,
    "rsi": 64.0,
-   "vol_ratio": 2.98,
+   "vol_ratio": 2.99,
    "target": 436.59,
    "stoploss": 397.68,
    "reasons": [
@@ -100,7 +100,7 @@
    "price": 1391.0,
    "score": 80,
    "rsi": 60.7,
-   "vol_ratio": 1.44,
+   "vol_ratio": 1.45,
    "target": 1498.1,
    "stoploss": 1337.45,
    "reasons": [
@@ -115,14 +115,14 @@
    "price": 335.35,
    "score": 80,
    "rsi": 65.2,
-   "vol_ratio": 2.75,
+   "vol_ratio": 2.76,
    "target": 358.63,
    "stoploss": 323.71,
    "reasons": [
     "Price 335.35 above 50-day average 316.11 (uptrend)",
     "20-day average is above 50-day average",
     "MACD histogram positive and rising",
-    "Volume 2.7x the 20-day average"
+    "Volume 2.8x the 20-day average"
    ]
   },
   {
@@ -130,7 +130,7 @@
    "price": 279.75,
    "score": 80,
    "rsi": 69.4,
-   "vol_ratio": 2.42,
+   "vol_ratio": 2.45,
    "target": 300.31,
    "stoploss": 269.47,
    "reasons": [
@@ -145,7 +145,7 @@
    "price": 223.4,
    "score": 80,
    "rsi": 50.9,
-   "vol_ratio": 1.49,
+   "vol_ratio": 1.5,
    "target": 234.17,
    "stoploss": 218.01,
    "reasons": [
@@ -175,14 +175,14 @@
    "price": 1854.0,
    "score": 80,
    "rsi": 47.1,
-   "vol_ratio": 1.74,
+   "vol_ratio": 1.75,
    "target": 1996.59,
    "stoploss": 1782.71,
    "reasons": [
     "Price 1854.00 above 50-day average 1820.34 (uptrend)",
     "20-day average is above 50-day average",
     "RSI 47.1: healthy momentum, not overbought",
-    "Volume 1.7x the 20-day average"
+    "Volume 1.8x the 20-day average"
    ]
   },
   {
@@ -235,7 +235,7 @@
    "price": 79.47,
    "score": 80,
    "rsi": 61.2,
-   "vol_ratio": 2.27,
+   "vol_ratio": 2.32,
    "target": 85.31,
    "stoploss": 76.55,
    "reasons": [
@@ -281,7 +281,7 @@
    "price": 4200.0,
    "score": 60,
    "rsi": 64.3,
-   "vol_ratio": 0.94,
+   "vol_ratio": 0.95,
    "target": 4441.79,
    "stoploss": 4079.1,
    "reasons": [
@@ -375,20 +375,6 @@
    ]
   },
   {
-   "ticker": "IDFCFIRSTB",
-   "price": 88.97,
-   "score": 60,
-   "rsi": 68.8,
-   "vol_ratio": 1.38,
-   "target": 95.84,
-   "stoploss": 85.54,
-   "reasons": [
-    "Price 88.97 above 50-day average 80.26 (uptrend)",
-    "20-day average is above 50-day average",
-    "Volume 1.4x the 20-day average"
-   ]
-  },
-  {
    "ticker": "IRFC",
    "price": 82.88,
    "score": 60,
@@ -465,7 +451,7 @@
    "score": 40,
    "rsi": 68.0,
    "vol_ratio": 0.79,
-   "target": 14890.22,
+   "target": 14890.23,
    "stoploss": 13374.89,
    "reasons": [
     "Price 13880.00 above 50-day average 12175.48 (uptrend)",
