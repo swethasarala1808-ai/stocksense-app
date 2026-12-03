@@ -1,77 +1,61 @@
 {
- "updated": "03 Dec 2026, 08:16 AM IST",
+ "updated": "03 Dec 2026, 09:42 AM IST",
  "picks": [
   {
-   "ticker": "ADANIPORTS",
-   "price": 1904.0,
+   "ticker": "NHPC",
+   "price": 79.55,
    "score": 80,
-   "rsi": 55.7,
-   "vol_ratio": 1.32,
-   "target": 2045.93,
-   "stoploss": 1833.04,
+   "rsi": 59.1,
+   "vol_ratio": 0.35,
+   "target": 85.76,
+   "stoploss": 76.44,
    "reasons": [
-    "Price 1904.00 above 50-day average 1826.53 (uptrend)",
+    "Price 79.55 above 50-day average 75.32 (uptrend)",
     "20-day average is above 50-day average",
-    "RSI 55.7: healthy momentum, not overbought",
-    "Volume 1.3x the 20-day average"
-   ]
-  },
-  {
-   "ticker": "HAL",
-   "price": 5460.0,
-   "score": 65,
-   "rsi": 73.9,
-   "vol_ratio": 1.48,
-   "target": 5869.4,
-   "stoploss": 5255.3,
-   "reasons": [
-    "Price 5460.00 above 50-day average 4862.74 (uptrend)",
-    "20-day average is above 50-day average",
-    "RSI 73.9: overbought, risk of pullback",
-    "MACD histogram positive and rising",
-    "Volume 1.5x the 20-day average"
+    "RSI 59.1: healthy momentum, not overbought",
+    "MACD histogram positive and rising"
    ]
   },
   {
    "ticker": "RELIANCE",
-   "price": 1349.1,
+   "price": 1349.3,
    "score": 60,
-   "rsi": 56.4,
-   "vol_ratio": 0.76,
-   "target": 1436.68,
-   "stoploss": 1305.31,
+   "rsi": 56.5,
+   "vol_ratio": 0.14,
+   "target": 1433.04,
+   "stoploss": 1307.43,
    "reasons": [
-    "Price 1349.10 above 50-day average 1260.54 (uptrend)",
+    "Price 1349.30 above 50-day average 1263.00 (uptrend)",
     "20-day average is above 50-day average",
-    "RSI 56.4: healthy momentum, not overbought"
+    "RSI 56.5: healthy momentum, not overbought"
    ]
   },
   {
    "ticker": "TCS",
-   "price": 2522.3,
+   "price": 2523.3,
    "score": 60,
-   "rsi": 55.0,
-   "vol_ratio": 0.95,
-   "target": 2755.14,
-   "stoploss": 2405.88,
+   "rsi": 55.1,
+   "vol_ratio": 0.11,
+   "target": 2746.23,
+   "stoploss": 2411.83,
    "reasons": [
-    "Price 2522.30 above 50-day average 2345.07 (uptrend)",
+    "Price 2523.30 above 50-day average 2353.65 (uptrend)",
     "20-day average is above 50-day average",
-    "RSI 55.0: healthy momentum, not overbought"
+    "RSI 55.1: healthy momentum, not overbought"
    ]
   },
   {
    "ticker": "INFY",
-   "price": 1156.0,
+   "price": 1161.1,
    "score": 60,
-   "rsi": 54.6,
-   "vol_ratio": 0.68,
-   "target": 1263.08,
-   "stoploss": 1102.46,
+   "rsi": 55.5,
+   "vol_ratio": 0.15,
+   "target": 1264.17,
+   "stoploss": 1109.56,
    "reasons": [
-    "Price 1156.00 above 50-day average 1088.08 (uptrend)",
+    "Price 1161.10 above 50-day average 1090.75 (uptrend)",
     "20-day average is above 50-day average",
-    "RSI 54.6: healthy momentum, not overbought"
+    "RSI 55.5: healthy momentum, not overbought"
    ]
   },
   {
@@ -79,434 +63,462 @@
    "price": 1650.0,
    "score": 60,
    "rsi": 64.0,
-   "vol_ratio": 0.69,
-   "target": 1765.66,
-   "stoploss": 1592.17,
+   "vol_ratio": 0.12,
+   "target": 1761.58,
+   "stoploss": 1594.21,
    "reasons": [
-    "Price 1650.00 above 50-day average 1448.20 (uptrend)",
+    "Price 1650.00 above 50-day average 1454.42 (uptrend)",
     "20-day average is above 50-day average",
     "RSI 64.0: healthy momentum, not overbought"
    ]
   },
   {
    "ticker": "SBIN",
-   "price": 1133.5,
-   "score": 60,
-   "rsi": 62.8,
-   "vol_ratio": 0.46,
-   "target": 1211.65,
-   "stoploss": 1094.42,
-   "reasons": [
-    "Price 1133.50 above 50-day average 1016.67 (uptrend)",
-    "20-day average is above 50-day average",
-    "RSI 62.8: healthy momentum, not overbought"
-   ]
-  },
-  {
-   "ticker": "BHARTIARTL",
-   "price": 2097.4,
-   "score": 60,
-   "rsi": 55.3,
-   "vol_ratio": 0.86,
-   "target": 2239.72,
-   "stoploss": 2026.24,
-   "reasons": [
-    "Price 2097.40 above 50-day average 1948.16 (uptrend)",
-    "20-day average is above 50-day average",
-    "RSI 55.3: healthy momentum, not overbought"
-   ]
-  },
-  {
-   "ticker": "ITC",
-   "price": 303.5,
-   "score": 60,
-   "rsi": 63.8,
-   "vol_ratio": 0.53,
-   "target": 322.96,
-   "stoploss": 293.77,
-   "reasons": [
-    "Price 303.50 above 50-day average 275.52 (uptrend)",
-    "20-day average is above 50-day average",
-    "RSI 63.8: healthy momentum, not overbought"
-   ]
-  },
-  {
-   "ticker": "LT",
-   "price": 4110.0,
-   "score": 60,
-   "rsi": 55.1,
-   "vol_ratio": 0.99,
-   "target": 4341.58,
-   "stoploss": 3994.21,
-   "reasons": [
-    "Price 4110.00 above 50-day average 3899.90 (uptrend)",
-    "20-day average is above 50-day average",
-    "RSI 55.1: healthy momentum, not overbought"
-   ]
-  },
-  {
-   "ticker": "AXISBANK",
-   "price": 1408.8,
-   "score": 60,
-   "rsi": 62.9,
-   "vol_ratio": 0.63,
-   "target": 1512.81,
-   "stoploss": 1356.79,
-   "reasons": [
-    "Price 1408.80 above 50-day average 1282.23 (uptrend)",
-    "20-day average is above 50-day average",
-    "RSI 62.9: healthy momentum, not overbought"
-   ]
-  },
-  {
-   "ticker": "BAJFINANCE",
-   "price": 1084.8,
-   "score": 60,
-   "rsi": 54.7,
-   "vol_ratio": 0.79,
-   "target": 1171.59,
-   "stoploss": 1041.41,
-   "reasons": [
-    "Price 1084.80 above 50-day average 1013.32 (uptrend)",
-    "20-day average is above 50-day average",
-    "RSI 54.7: healthy momentum, not overbought"
-   ]
-  },
-  {
-   "ticker": "MARUTI",
-   "price": 13600.0,
-   "score": 60,
-   "rsi": 61.6,
-   "vol_ratio": 0.86,
-   "target": 14638.35,
-   "stoploss": 13080.82,
-   "reasons": [
-    "Price 13600.00 above 50-day average 12204.16 (uptrend)",
-    "20-day average is above 50-day average",
-    "RSI 61.6: healthy momentum, not overbought"
-   ]
-  },
-  {
-   "ticker": "SUNPHARMA",
-   "price": 1913.4,
-   "score": 60,
-   "rsi": 58.2,
-   "vol_ratio": 0.89,
-   "target": 2048.02,
-   "stoploss": 1846.09,
-   "reasons": [
-    "Price 1913.40 above 50-day average 1824.03 (uptrend)",
-    "20-day average is above 50-day average",
-    "RSI 58.2: healthy momentum, not overbought"
-   ]
-  },
-  {
-   "ticker": "NTPC",
-   "price": 325.0,
-   "score": 60,
-   "rsi": 54.4,
-   "vol_ratio": 1.18,
-   "target": 348.26,
-   "stoploss": 313.37,
-   "reasons": [
-    "Price 325.00 above 50-day average 316.15 (uptrend)",
-    "20-day average is above 50-day average",
-    "RSI 54.4: healthy momentum, not overbought"
-   ]
-  },
-  {
-   "ticker": "POWERGRID",
-   "price": 266.0,
-   "score": 60,
-   "rsi": 53.1,
-   "vol_ratio": 0.87,
-   "target": 287.81,
-   "stoploss": 255.1,
-   "reasons": [
-    "Price 266.00 above 50-day average 257.57 (uptrend)",
-    "20-day average is above 50-day average",
-    "RSI 53.1: healthy momentum, not overbought"
-   ]
-  },
-  {
-   "ticker": "WIPRO",
-   "price": 193.02,
-   "score": 60,
-   "rsi": 54.9,
-   "vol_ratio": 0.52,
-   "target": 208.83,
-   "stoploss": 185.12,
-   "reasons": [
-    "Price 193.02 above 50-day average 181.00 (uptrend)",
-    "20-day average is above 50-day average",
-    "RSI 54.9: healthy momentum, not overbought"
-   ]
-  },
-  {
-   "ticker": "M&M",
-   "price": 3428.2,
+   "price": 1124.6,
    "score": 60,
    "rsi": 60.2,
-   "vol_ratio": 0.54,
-   "target": 3697.05,
-   "stoploss": 3293.77,
+   "vol_ratio": 0.05,
+   "target": 1199.94,
+   "stoploss": 1086.93,
    "reasons": [
-    "Price 3428.20 above 50-day average 3083.61 (uptrend)",
+    "Price 1124.60 above 50-day average 1019.23 (uptrend)",
     "20-day average is above 50-day average",
     "RSI 60.2: healthy momentum, not overbought"
    ]
   },
   {
-   "ticker": "ULTRACEMCO",
-   "price": 12400.0,
+   "ticker": "BHARTIARTL",
+   "price": 2034.9,
+   "score": 60,
+   "rsi": 47.4,
+   "vol_ratio": 0.12,
+   "target": 2180.94,
+   "stoploss": 1961.88,
+   "reasons": [
+    "Price 2034.90 above 50-day average 1952.14 (uptrend)",
+    "20-day average is above 50-day average",
+    "RSI 47.4: healthy momentum, not overbought"
+   ]
+  },
+  {
+   "ticker": "ITC",
+   "price": 302.0,
+   "score": 60,
+   "rsi": 61.9,
+   "vol_ratio": 0.09,
+   "target": 320.67,
+   "stoploss": 292.66,
+   "reasons": [
+    "Price 302.00 above 50-day average 276.31 (uptrend)",
+    "20-day average is above 50-day average",
+    "RSI 61.9: healthy momentum, not overbought"
+   ]
+  },
+  {
+   "ticker": "LT",
+   "price": 4128.0,
+   "score": 60,
+   "rsi": 56.5,
+   "vol_ratio": 0.05,
+   "target": 4349.91,
+   "stoploss": 4017.04,
+   "reasons": [
+    "Price 4128.00 above 50-day average 3904.76 (uptrend)",
+    "20-day average is above 50-day average",
+    "RSI 56.5: healthy momentum, not overbought"
+   ]
+  },
+  {
+   "ticker": "AXISBANK",
+   "price": 1414.0,
+   "score": 60,
+   "rsi": 63.6,
+   "vol_ratio": 0.06,
+   "target": 1512.83,
+   "stoploss": 1364.58,
+   "reasons": [
+    "Price 1414.00 above 50-day average 1285.37 (uptrend)",
+    "20-day average is above 50-day average",
+    "RSI 63.6: healthy momentum, not overbought"
+   ]
+  },
+  {
+   "ticker": "HINDUNILVR",
+   "price": 2135.5,
+   "score": 60,
+   "rsi": 64.9,
+   "vol_ratio": 0.07,
+   "target": 2278.53,
+   "stoploss": 2063.99,
+   "reasons": [
+    "Price 2135.50 above 50-day average 1934.20 (uptrend)",
+    "20-day average is above 50-day average",
+    "RSI 64.9: healthy momentum, not overbought"
+   ]
+  },
+  {
+   "ticker": "BAJFINANCE",
+   "price": 1087.5,
    "score": 60,
    "rsi": 55.2,
-   "vol_ratio": 1.19,
-   "target": 13213.65,
-   "stoploss": 11993.17,
+   "vol_ratio": 0.1,
+   "target": 1171.97,
+   "stoploss": 1045.27,
    "reasons": [
-    "Price 12400.00 above 50-day average 11522.12 (uptrend)",
+    "Price 1087.50 above 50-day average 1014.27 (uptrend)",
     "20-day average is above 50-day average",
     "RSI 55.2: healthy momentum, not overbought"
    ]
   },
   {
-   "ticker": "BANKBARODA",
-   "price": 277.95,
+   "ticker": "MARUTI",
+   "price": 13611.0,
    "score": 60,
-   "rsi": 62.3,
-   "vol_ratio": 0.71,
-   "target": 298.59,
-   "stoploss": 267.63,
+   "rsi": 61.7,
+   "vol_ratio": 0.06,
+   "target": 14597.89,
+   "stoploss": 13117.55,
    "reasons": [
-    "Price 277.95 above 50-day average 248.58 (uptrend)",
+    "Price 13611.00 above 50-day average 12229.62 (uptrend)",
     "20-day average is above 50-day average",
-    "RSI 62.3: healthy momentum, not overbought"
+    "RSI 61.7: healthy momentum, not overbought"
    ]
   },
   {
-   "ticker": "IOC",
-   "price": 141.14,
+   "ticker": "SUNPHARMA",
+   "price": 1898.5,
    "score": 60,
-   "rsi": 48.9,
-   "vol_ratio": 1.02,
-   "target": 151.08,
-   "stoploss": 136.17,
+   "rsi": 55.4,
+   "vol_ratio": 0.05,
+   "target": 2028.97,
+   "stoploss": 1833.26,
    "reasons": [
-    "Price 141.14 above 50-day average 136.82 (uptrend)",
+    "Price 1898.50 above 50-day average 1824.66 (uptrend)",
     "20-day average is above 50-day average",
-    "RSI 48.9: healthy momentum, not overbought"
+    "RSI 55.4: healthy momentum, not overbought"
    ]
   },
   {
-   "ticker": "GAIL",
-   "price": 190.92,
+   "ticker": "NTPC",
+   "price": 325.6,
    "score": 60,
-   "rsi": 62.9,
-   "vol_ratio": 1.09,
-   "target": 203.46,
-   "stoploss": 184.65,
+   "rsi": 54.9,
+   "vol_ratio": 0.09,
+   "target": 347.82,
+   "stoploss": 314.49,
    "reasons": [
-    "Price 190.92 above 50-day average 176.46 (uptrend)",
+    "Price 325.60 above 50-day average 316.25 (uptrend)",
     "20-day average is above 50-day average",
-    "RSI 62.9: healthy momentum, not overbought"
+    "RSI 54.9: healthy momentum, not overbought"
    ]
   },
   {
-   "ticker": "IDFCFIRSTB",
-   "price": 87.59,
-   "score": 60,
-   "rsi": 64.0,
-   "vol_ratio": 0.68,
-   "target": 94.26,
-   "stoploss": 84.25,
-   "reasons": [
-    "Price 87.59 above 50-day average 80.34 (uptrend)",
-    "20-day average is above 50-day average",
-    "RSI 64.0: healthy momentum, not overbought"
-   ]
-  },
-  {
-   "ticker": "IRFC",
-   "price": 80.24,
-   "score": 60,
-   "rsi": 48.2,
-   "vol_ratio": 0.66,
-   "target": 87.22,
-   "stoploss": 76.75,
-   "reasons": [
-    "Price 80.24 above 50-day average 78.78 (uptrend)",
-    "20-day average is above 50-day average",
-    "RSI 48.2: healthy momentum, not overbought"
-   ]
-  },
-  {
-   "ticker": "NHPC",
-   "price": 78.15,
+   "ticker": "POWERGRID",
+   "price": 268.55,
    "score": 60,
    "rsi": 55.3,
-   "vol_ratio": 0.47,
-   "target": 84.35,
-   "stoploss": 75.05,
+   "vol_ratio": 0.17,
+   "target": 290.05,
+   "stoploss": 257.8,
    "reasons": [
-    "Price 78.15 above 50-day average 75.27 (uptrend)",
+    "Price 268.55 above 50-day average 257.60 (uptrend)",
     "20-day average is above 50-day average",
     "RSI 55.3: healthy momentum, not overbought"
    ]
   },
   {
-   "ticker": "CANBK",
-   "price": 130.85,
+   "ticker": "ONGC",
+   "price": 221.45,
    "score": 60,
-   "rsi": 53.5,
-   "vol_ratio": 0.73,
-   "target": 141.41,
-   "stoploss": 125.57,
+   "rsi": 46.7,
+   "vol_ratio": 0.07,
+   "target": 231.95,
+   "stoploss": 216.2,
    "reasons": [
-    "Price 130.85 above 50-day average 124.27 (uptrend)",
+    "Price 221.45 above 50-day average 221.40 (uptrend)",
     "20-day average is above 50-day average",
-    "RSI 53.5: healthy momentum, not overbought"
+    "RSI 46.7: healthy momentum, not overbought"
+   ]
+  },
+  {
+   "ticker": "WIPRO",
+   "price": 191.78,
+   "score": 60,
+   "rsi": 53.0,
+   "vol_ratio": 0.1,
+   "target": 207.19,
+   "stoploss": 184.07,
+   "reasons": [
+    "Price 191.78 above 50-day average 181.50 (uptrend)",
+    "20-day average is above 50-day average",
+    "RSI 53.0: healthy momentum, not overbought"
+   ]
+  },
+  {
+   "ticker": "HCLTECH",
+   "price": 1392.8,
+   "score": 60,
+   "rsi": 51.3,
+   "vol_ratio": 0.1,
+   "target": 1511.99,
+   "stoploss": 1333.2,
+   "reasons": [
+    "Price 1392.80 above 50-day average 1342.85 (uptrend)",
+    "20-day average is above 50-day average",
+    "RSI 51.3: healthy momentum, not overbought"
+   ]
+  },
+  {
+   "ticker": "M&M",
+   "price": 3426.0,
+   "score": 60,
+   "rsi": 60.0,
+   "vol_ratio": 0.05,
+   "target": 3683.19,
+   "stoploss": 3297.4,
+   "reasons": [
+    "Price 3426.00 above 50-day average 3091.09 (uptrend)",
+    "20-day average is above 50-day average",
+    "RSI 60.0: healthy momentum, not overbought"
+   ]
+  },
+  {
+   "ticker": "ADANIPORTS",
+   "price": 1910.9,
+   "score": 60,
+   "rsi": 56.8,
+   "vol_ratio": 0.09,
+   "target": 2045.61,
+   "stoploss": 1843.55,
+   "reasons": [
+    "Price 1910.90 above 50-day average 1828.27 (uptrend)",
+    "20-day average is above 50-day average",
+    "RSI 56.8: healthy momentum, not overbought"
+   ]
+  },
+  {
+   "ticker": "ULTRACEMCO",
+   "price": 12215.0,
+   "score": 60,
+   "rsi": 51.0,
+   "vol_ratio": 0.07,
+   "target": 13012.75,
+   "stoploss": 11816.12,
+   "reasons": [
+    "Price 12215.00 above 50-day average 11546.14 (uptrend)",
+    "20-day average is above 50-day average",
+    "RSI 51.0: healthy momentum, not overbought"
+   ]
+  },
+  {
+   "ticker": "BANKBARODA",
+   "price": 275.25,
+   "score": 60,
+   "rsi": 59.2,
+   "vol_ratio": 0.07,
+   "target": 295.33,
+   "stoploss": 265.21,
+   "reasons": [
+    "Price 275.25 above 50-day average 249.38 (uptrend)",
+    "20-day average is above 50-day average",
+    "RSI 59.2: healthy momentum, not overbought"
+   ]
+  },
+  {
+   "ticker": "PNB",
+   "price": 147.58,
+   "score": 60,
+   "rsi": 63.9,
+   "vol_ratio": 0.07,
+   "target": 160.09,
+   "stoploss": 141.33,
+   "reasons": [
+    "Price 147.58 above 50-day average 128.04 (uptrend)",
+    "20-day average is above 50-day average",
+    "RSI 63.9: healthy momentum, not overbought"
+   ]
+  },
+  {
+   "ticker": "IOC",
+   "price": 141.46,
+   "score": 60,
+   "rsi": 49.5,
+   "vol_ratio": 0.1,
+   "target": 150.98,
+   "stoploss": 136.7,
+   "reasons": [
+    "Price 141.46 above 50-day average 136.91 (uptrend)",
+    "20-day average is above 50-day average",
+    "RSI 49.5: healthy momentum, not overbought"
+   ]
+  },
+  {
+   "ticker": "GAIL",
+   "price": 189.55,
+   "score": 60,
+   "rsi": 60.0,
+   "vol_ratio": 0.11,
+   "target": 201.67,
+   "stoploss": 183.49,
+   "reasons": [
+    "Price 189.55 above 50-day average 176.81 (uptrend)",
+    "20-day average is above 50-day average",
+    "RSI 60.0: healthy momentum, not overbought"
+   ]
+  },
+  {
+   "ticker": "IDFCFIRSTB",
+   "price": 86.68,
+   "score": 60,
+   "rsi": 60.7,
+   "vol_ratio": 0.13,
+   "target": 93.27,
+   "stoploss": 83.39,
+   "reasons": [
+    "Price 86.68 above 50-day average 80.36 (uptrend)",
+    "20-day average is above 50-day average",
+    "RSI 60.7: healthy momentum, not overbought"
+   ]
+  },
+  {
+   "ticker": "IRFC",
+   "price": 80.5,
+   "score": 60,
+   "rsi": 49.0,
+   "vol_ratio": 0.1,
+   "target": 87.19,
+   "stoploss": 77.16,
+   "reasons": [
+    "Price 80.50 above 50-day average 78.79 (uptrend)",
+    "20-day average is above 50-day average",
+    "RSI 49.0: healthy momentum, not overbought"
+   ]
+  },
+  {
+   "ticker": "CANBK",
+   "price": 129.11,
+   "score": 60,
+   "rsi": 50.1,
+   "vol_ratio": 0.09,
+   "target": 139.37,
+   "stoploss": 123.98,
+   "reasons": [
+    "Price 129.11 above 50-day average 124.38 (uptrend)",
+    "20-day average is above 50-day average",
+    "RSI 50.1: healthy momentum, not overbought"
    ]
   },
   {
    "ticker": "BEL",
-   "price": 417.5,
+   "price": 422.8,
    "score": 60,
-   "rsi": 66.7,
-   "vol_ratio": 0.81,
-   "target": 443.47,
-   "stoploss": 404.51,
+   "rsi": 69.5,
+   "vol_ratio": 0.26,
+   "target": 448.67,
+   "stoploss": 409.86,
    "reasons": [
-    "Price 417.50 above 50-day average 388.32 (uptrend)",
+    "Price 422.80 above 50-day average 388.91 (uptrend)",
     "20-day average is above 50-day average",
     "MACD histogram positive and rising"
    ]
   },
   {
-   "ticker": "KOTAKBANK",
-   "price": 519.7,
+   "ticker": "HAL",
+   "price": 5457.0,
    "score": 45,
-   "rsi": 70.6,
-   "vol_ratio": 1.12,
-   "target": 554.74,
-   "stoploss": 502.18,
+   "rsi": 73.7,
+   "vol_ratio": 0.13,
+   "target": 5848.62,
+   "stoploss": 5261.19,
    "reasons": [
-    "Price 519.70 above 50-day average 454.53 (uptrend)",
+    "Price 5457.00 above 50-day average 4875.87 (uptrend)",
     "20-day average is above 50-day average",
-    "RSI 70.6: overbought, risk of pullback",
+    "RSI 73.7: overbought, risk of pullback",
     "MACD histogram positive and rising"
    ]
   },
   {
    "ticker": "HDFCBANK",
-   "price": 858.15,
+   "price": 866.9,
    "score": 40,
-   "rsi": 67.1,
-   "vol_ratio": 0.48,
-   "target": 916.92,
-   "stoploss": 828.77,
+   "rsi": 68.7,
+   "vol_ratio": 0.08,
+   "target": 924.39,
+   "stoploss": 838.16,
    "reasons": [
-    "Price 858.15 above 50-day average 752.89 (uptrend)",
+    "Price 866.90 above 50-day average 755.61 (uptrend)",
     "20-day average is above 50-day average"
    ]
   },
   {
-   "ticker": "HINDUNILVR",
-   "price": 2150.3,
+   "ticker": "KOTAKBANK",
+   "price": 516.7,
    "score": 40,
-   "rsi": 67.5,
-   "vol_ratio": 0.77,
-   "target": 2299.11,
-   "stoploss": 2075.89,
+   "rsi": 68.2,
+   "vol_ratio": 0.04,
+   "target": 550.17,
+   "stoploss": 499.97,
    "reasons": [
-    "Price 2150.30 above 50-day average 1929.76 (uptrend)",
+    "Price 516.70 above 50-day average 456.53 (uptrend)",
     "20-day average is above 50-day average"
    ]
   },
   {
    "ticker": "COALINDIA",
-   "price": 392.1,
+   "price": 391.6,
    "score": 40,
-   "rsi": 48.3,
-   "vol_ratio": 0.57,
-   "target": 414.98,
-   "stoploss": 380.66,
+   "rsi": 47.8,
+   "vol_ratio": 0.06,
+   "target": 413.68,
+   "stoploss": 380.56,
    "reasons": [
-    "RSI 48.3: healthy momentum, not overbought",
+    "RSI 47.8: healthy momentum, not overbought",
     "MACD histogram positive and rising"
    ]
   },
   {
-   "ticker": "PNB",
-   "price": 149.83,
-   "score": 40,
-   "rsi": 69.3,
-   "vol_ratio": 0.63,
-   "target": 162.74,
-   "stoploss": 143.38,
-   "reasons": [
-    "Price 149.83 above 50-day average 127.44 (uptrend)",
-    "20-day average is above 50-day average"
-   ]
-  },
-  {
-   "ticker": "ONGC",
-   "price": 221.0,
-   "score": 35,
-   "rsi": 45.6,
-   "vol_ratio": 0.77,
-   "target": 231.97,
-   "stoploss": 215.51,
-   "reasons": [
-    "20-day average is above 50-day average",
-    "RSI 45.6: healthy momentum, not overbought"
-   ]
-  },
-  {
    "ticker": "RECLTD",
-   "price": 295.0,
+   "price": 296.9,
    "score": 35,
-   "rsi": 47.7,
-   "vol_ratio": 0.95,
-   "target": 317.73,
-   "stoploss": 283.64,
+   "rsi": 49.3,
+   "vol_ratio": 0.09,
+   "target": 318.67,
+   "stoploss": 286.02,
    "reasons": [
     "20-day average is above 50-day average",
-    "RSI 47.7: healthy momentum, not overbought"
-   ]
-  },
-  {
-   "ticker": "TATASTEEL",
-   "price": 161.4,
-   "score": 20,
-   "rsi": 35.1,
-   "vol_ratio": 1.29,
-   "target": 176.66,
-   "stoploss": 153.77,
-   "reasons": [
-    "Volume 1.3x the 20-day average"
+    "RSI 49.3: healthy momentum, not overbought"
    ]
   },
   {
    "ticker": "TITAN",
-   "price": 4600.7,
+   "price": 4583.4,
    "score": 15,
-   "rsi": 44.7,
-   "vol_ratio": 1.09,
-   "target": 4960.19,
-   "stoploss": 4420.96,
+   "rsi": 43.7,
+   "vol_ratio": 0.14,
+   "target": 4927.69,
+   "stoploss": 4411.26,
    "reasons": [
     "20-day average is above 50-day average"
    ]
   },
   {
-   "ticker": "SAIL",
-   "price": 161.65,
+   "ticker": "TATASTEEL",
+   "price": 162.09,
    "score": 0,
-   "rsi": 41.9,
-   "vol_ratio": 0.38,
-   "target": 177.0,
-   "stoploss": 153.98,
+   "rsi": 36.2,
+   "vol_ratio": 0.13,
+   "target": 176.77,
+   "stoploss": 154.75,
+   "reasons": []
+  },
+  {
+   "ticker": "SAIL",
+   "price": 161.29,
+   "score": 0,
+   "rsi": 41.4,
+   "vol_ratio": 0.08,
+   "target": 175.99,
+   "stoploss": 153.94,
    "reasons": []
   }
  ]
