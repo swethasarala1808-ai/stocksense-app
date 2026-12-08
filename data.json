@@ -1,5 +1,5 @@
 {
- "updated": "08 Dec 2026, 08:13 PM IST",
+ "updated": "08 Dec 2026, 09:20 PM IST",
  "picks": [
   {
    "ticker": "RELIANCE",
@@ -88,6 +88,21 @@
     "Price 225.00 above 50-day average 221.21 (uptrend)",
     "20-day average is above 50-day average",
     "RSI 53.9: healthy momentum, not overbought",
+    "MACD histogram positive and rising"
+   ]
+  },
+  {
+   "ticker": "WIPRO",
+   "price": 202.36,
+   "score": 80,
+   "rsi": 64.0,
+   "vol_ratio": 1.08,
+   "target": 218.54,
+   "stoploss": 194.27,
+   "reasons": [
+    "Price 202.36 above 50-day average 183.54 (uptrend)",
+    "20-day average is above 50-day average",
+    "RSI 64.0: healthy momentum, not overbought",
     "MACD histogram positive and rising"
    ]
   },
