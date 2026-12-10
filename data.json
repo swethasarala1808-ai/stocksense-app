@@ -1,5 +1,5 @@
 {
- "updated": "11 Dec 2026, 12:08 AM IST",
+ "updated": "11 Dec 2026, 01:34 AM IST",
  "picks": [
   {
    "ticker": "TITAN",
@@ -274,20 +274,6 @@
     "Price 317.80 above 50-day average 316.20 (uptrend)",
     "20-day average is above 50-day average",
     "RSI 47.1: healthy momentum, not overbought"
-   ]
-  },
-  {
-   "ticker": "POWERGRID",
-   "price": 269.0,
-   "score": 60,
-   "rsi": 55.6,
-   "vol_ratio": 1.04,
-   "target": 288.69,
-   "stoploss": 259.16,
-   "reasons": [
-    "Price 269.00 above 50-day average 257.57 (uptrend)",
-    "20-day average is above 50-day average",
-    "RSI 55.6: healthy momentum, not overbought"
    ]
   },
   {
