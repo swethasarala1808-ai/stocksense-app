@@ -1,12 +1,12 @@
 {
- "updated": "09 Dec 2026, 11:48 PM IST",
+ "updated": "11 Dec 2026, 12:08 AM IST",
  "picks": [
   {
    "ticker": "TITAN",
    "price": 4765.8,
    "score": 100,
    "rsi": 54.5,
-   "vol_ratio": 1.39,
+   "vol_ratio": 1.34,
    "target": 5141.45,
    "stoploss": 4577.98,
    "reasons": [
@@ -14,7 +14,7 @@
     "20-day average is above 50-day average",
     "RSI 54.5: healthy momentum, not overbought",
     "MACD histogram positive and rising",
-    "Volume 1.4x the 20-day average"
+    "Volume 1.3x the 20-day average"
    ]
   },
   {
@@ -22,14 +22,14 @@
    "price": 1324.9,
    "score": 80,
    "rsi": 49.2,
-   "vol_ratio": 1.45,
+   "vol_ratio": 1.34,
    "target": 1410.0,
    "stoploss": 1282.35,
    "reasons": [
     "Price 1324.90 above 50-day average 1270.28 (uptrend)",
     "20-day average is above 50-day average",
     "RSI 49.2: healthy momentum, not overbought",
-    "Volume 1.4x the 20-day average"
+    "Volume 1.3x the 20-day average"
    ]
   },
   {
@@ -37,29 +37,14 @@
    "price": 2693.0,
    "score": 80,
    "rsi": 65.9,
-   "vol_ratio": 1.49,
+   "vol_ratio": 1.43,
    "target": 2932.2,
    "stoploss": 2573.4,
    "reasons": [
     "Price 2693.00 above 50-day average 2397.29 (uptrend)",
     "20-day average is above 50-day average",
     "MACD histogram positive and rising",
-    "Volume 1.5x the 20-day average"
-   ]
-  },
-  {
-   "ticker": "BHARTIARTL",
-   "price": 2030.9,
-   "score": 80,
-   "rsi": 46.3,
-   "vol_ratio": 1.32,
-   "target": 2167.29,
-   "stoploss": 1962.71,
-   "reasons": [
-    "Price 2030.90 above 50-day average 1973.50 (uptrend)",
-    "20-day average is above 50-day average",
-    "RSI 46.3: healthy momentum, not overbought",
-    "Volume 1.3x the 20-day average"
+    "Volume 1.4x the 20-day average"
    ]
   },
   {
@@ -67,7 +52,7 @@
    "price": 221.59,
    "score": 80,
    "rsi": 46.9,
-   "vol_ratio": 1.45,
+   "vol_ratio": 1.4,
    "target": 232.39,
    "stoploss": 216.19,
    "reasons": [
@@ -82,14 +67,14 @@
    "price": 204.29,
    "score": 80,
    "rsi": 65.8,
-   "vol_ratio": 1.36,
+   "vol_ratio": 1.3,
    "target": 220.36,
    "stoploss": 196.26,
    "reasons": [
     "Price 204.29 above 50-day average 184.36 (uptrend)",
     "20-day average is above 50-day average",
     "MACD histogram positive and rising",
-    "Volume 1.4x the 20-day average"
+    "Volume 1.3x the 20-day average"
    ]
   },
   {
@@ -97,7 +82,7 @@
    "price": 136.0,
    "score": 80,
    "rsi": 60.5,
-   "vol_ratio": 1.33,
+   "vol_ratio": 1.31,
    "target": 147.23,
    "stoploss": 130.39,
    "reasons": [
@@ -112,7 +97,7 @@
    "price": 1604.6,
    "score": 65,
    "rsi": 73.1,
-   "vol_ratio": 2.26,
+   "vol_ratio": 2.17,
    "target": 1750.44,
    "stoploss": 1531.68,
    "reasons": [
@@ -120,7 +105,7 @@
     "20-day average is above 50-day average",
     "RSI 73.1: overbought, risk of pullback",
     "MACD histogram positive and rising",
-    "Volume 2.3x the 20-day average"
+    "Volume 2.2x the 20-day average"
    ]
   },
   {
@@ -142,7 +127,7 @@
    "price": 1665.3,
    "score": 60,
    "rsi": 64.1,
-   "vol_ratio": 0.86,
+   "vol_ratio": 0.81,
    "target": 1772.52,
    "stoploss": 1611.69,
    "reasons": [
@@ -156,7 +141,7 @@
    "price": 1132.5,
    "score": 60,
    "rsi": 60.5,
-   "vol_ratio": 0.61,
+   "vol_ratio": 0.59,
    "target": 1205.27,
    "stoploss": 1096.11,
    "reasons": [
@@ -166,11 +151,25 @@
    ]
   },
   {
+   "ticker": "BHARTIARTL",
+   "price": 2030.9,
+   "score": 60,
+   "rsi": 46.3,
+   "vol_ratio": 1.18,
+   "target": 2167.28,
+   "stoploss": 1962.71,
+   "reasons": [
+    "Price 2030.90 above 50-day average 1973.50 (uptrend)",
+    "20-day average is above 50-day average",
+    "RSI 46.3: healthy momentum, not overbought"
+   ]
+  },
+  {
    "ticker": "ITC",
    "price": 300.5,
    "score": 60,
    "rsi": 57.6,
-   "vol_ratio": 0.53,
+   "vol_ratio": 0.51,
    "target": 318.48,
    "stoploss": 291.51,
    "reasons": [
@@ -184,7 +183,7 @@
    "price": 4137.5,
    "score": 60,
    "rsi": 56.1,
-   "vol_ratio": 1.19,
+   "vol_ratio": 1.15,
    "target": 4353.64,
    "stoploss": 4029.43,
    "reasons": [
@@ -198,7 +197,7 @@
    "price": 1418.3,
    "score": 60,
    "rsi": 60.0,
-   "vol_ratio": 0.68,
+   "vol_ratio": 0.65,
    "target": 1520.15,
    "stoploss": 1367.37,
    "reasons": [
@@ -212,7 +211,7 @@
    "price": 518.7,
    "score": 60,
    "rsi": 64.1,
-   "vol_ratio": 0.87,
+   "vol_ratio": 0.83,
    "target": 553.21,
    "stoploss": 501.45,
    "reasons": [
@@ -226,7 +225,7 @@
    "price": 1090.9,
    "score": 60,
    "rsi": 54.9,
-   "vol_ratio": 0.78,
+   "vol_ratio": 0.73,
    "target": 1179.51,
    "stoploss": 1046.6,
    "reasons": [
@@ -254,7 +253,7 @@
    "price": 1937.1,
    "score": 60,
    "rsi": 60.0,
-   "vol_ratio": 0.8,
+   "vol_ratio": 0.7,
    "target": 2062.52,
    "stoploss": 1874.39,
    "reasons": [
@@ -268,7 +267,7 @@
    "price": 317.8,
    "score": 60,
    "rsi": 47.1,
-   "vol_ratio": 1.16,
+   "vol_ratio": 1.1,
    "target": 340.12,
    "stoploss": 306.64,
    "reasons": [
@@ -282,7 +281,7 @@
    "price": 269.0,
    "score": 60,
    "rsi": 55.6,
-   "vol_ratio": 1.19,
+   "vol_ratio": 1.04,
    "target": 288.69,
    "stoploss": 259.16,
    "reasons": [
@@ -296,7 +295,7 @@
    "price": 3366.0,
    "score": 60,
    "rsi": 53.9,
-   "vol_ratio": 0.77,
+   "vol_ratio": 0.69,
    "target": 3618.32,
    "stoploss": 3239.84,
    "reasons": [
@@ -338,7 +337,7 @@
    "price": 148.76,
    "score": 60,
    "rsi": 61.9,
-   "vol_ratio": 0.67,
+   "vol_ratio": 0.63,
    "target": 157.94,
    "stoploss": 144.17,
    "reasons": [
@@ -352,7 +351,7 @@
    "price": 198.5,
    "score": 60,
    "rsi": 67.5,
-   "vol_ratio": 0.81,
+   "vol_ratio": 0.77,
    "target": 211.71,
    "stoploss": 191.9,
    "reasons": [
@@ -366,7 +365,7 @@
    "price": 83.45,
    "score": 60,
    "rsi": 50.4,
-   "vol_ratio": 0.47,
+   "vol_ratio": 0.45,
    "target": 90.83,
    "stoploss": 79.76,
    "reasons": [
@@ -380,7 +379,7 @@
    "price": 79.6,
    "score": 60,
    "rsi": 46.5,
-   "vol_ratio": 0.53,
+   "vol_ratio": 0.52,
    "target": 85.8,
    "stoploss": 76.5,
    "reasons": [
@@ -394,7 +393,7 @@
    "price": 78.28,
    "score": 60,
    "rsi": 53.8,
-   "vol_ratio": 0.6,
+   "vol_ratio": 0.56,
    "target": 83.86,
    "stoploss": 75.49,
    "reasons": [
@@ -408,7 +407,7 @@
    "price": 411.7,
    "score": 60,
    "rsi": 56.4,
-   "vol_ratio": 0.99,
+   "vol_ratio": 0.95,
    "target": 439.76,
    "stoploss": 397.67,
    "reasons": [
@@ -422,14 +421,14 @@
    "price": 2233.6,
    "score": 45,
    "rsi": 71.3,
-   "vol_ratio": 1.28,
+   "vol_ratio": 1.2,
    "target": 2381.66,
    "stoploss": 2159.57,
    "reasons": [
     "Price 2233.60 above 50-day average 1959.44 (uptrend)",
     "20-day average is above 50-day average",
     "RSI 71.3: overbought, risk of pullback",
-    "Volume 1.3x the 20-day average"
+    "Volume 1.2x the 20-day average"
    ]
   },
   {
@@ -437,7 +436,7 @@
    "price": 294.5,
    "score": 45,
    "rsi": 71.6,
-   "vol_ratio": 0.7,
+   "vol_ratio": 0.68,
    "target": 316.77,
    "stoploss": 283.37,
    "reasons": [
@@ -452,7 +451,7 @@
    "price": 866.5,
    "score": 40,
    "rsi": 67.5,
-   "vol_ratio": 0.63,
+   "vol_ratio": 0.6,
    "target": 921.07,
    "stoploss": 839.21,
    "reasons": [
@@ -465,7 +464,7 @@
    "price": 153.52,
    "score": 40,
    "rsi": 67.4,
-   "vol_ratio": 0.86,
+   "vol_ratio": 0.84,
    "target": 166.63,
    "stoploss": 146.97,
    "reasons": [
@@ -478,7 +477,7 @@
    "price": 162.25,
    "score": 40,
    "rsi": 45.0,
-   "vol_ratio": 0.4,
+   "vol_ratio": 0.39,
    "target": 175.79,
    "stoploss": 155.48,
    "reasons": [
@@ -491,9 +490,9 @@
    "price": 5438.0,
    "score": 40,
    "rsi": 68.6,
-   "vol_ratio": 0.51,
+   "vol_ratio": 0.5,
    "target": 5831.15,
-   "stoploss": 5241.42,
+   "stoploss": 5241.43,
    "reasons": [
     "Price 5438.00 above 50-day average 4928.21 (uptrend)",
     "20-day average is above 50-day average"
@@ -503,12 +502,12 @@
    "ticker": "COALINDIA",
    "price": 389.2,
    "score": 20,
-   "rsi": 45.9,
-   "vol_ratio": 0.98,
+   "rsi": 46.0,
+   "vol_ratio": 0.94,
    "target": 408.98,
    "stoploss": 379.31,
    "reasons": [
-    "RSI 45.9: healthy momentum, not overbought"
+    "RSI 46.0: healthy momentum, not overbought"
    ]
   },
   {
@@ -516,7 +515,7 @@
    "price": 291.0,
    "score": 15,
    "rsi": 44.0,
-   "vol_ratio": 0.69,
+   "vol_ratio": 0.66,
    "target": 312.52,
    "stoploss": 280.24,
    "reasons": [
@@ -528,7 +527,7 @@
    "price": 163.75,
    "score": 0,
    "rsi": 40.5,
-   "vol_ratio": 0.52,
+   "vol_ratio": 0.49,
    "target": 177.07,
    "stoploss": 157.09,
    "reasons": []
