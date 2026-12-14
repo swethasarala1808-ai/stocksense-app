@@ -1,5 +1,5 @@
 {
- "updated": "15 Dec 2026, 01:15 AM IST",
+ "updated": "15 Dec 2026, 02:58 AM IST",
  "picks": [
   {
    "ticker": "INFY",
@@ -329,6 +329,20 @@
     "Price 1872.60 above 50-day average 1842.58 (uptrend)",
     "20-day average is above 50-day average",
     "RSI 47.5: healthy momentum, not overbought"
+   ]
+  },
+  {
+   "ticker": "PNB",
+   "price": 150.95,
+   "score": 60,
+   "rsi": 62.2,
+   "vol_ratio": 0.63,
+   "target": 163.86,
+   "stoploss": 144.5,
+   "reasons": [
+    "Price 150.95 above 50-day average 132.15 (uptrend)",
+    "20-day average is above 50-day average",
+    "RSI 62.2: healthy momentum, not overbought"
    ]
   },
   {
