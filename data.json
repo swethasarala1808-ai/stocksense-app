@@ -1,5 +1,5 @@
 {
- "updated": "17 Dec 2026, 03:42 PM IST",
+ "updated": "17 Dec 2026, 04:42 PM IST",
  "picks": [
   {
    "ticker": "ITC",
@@ -21,7 +21,7 @@
    "price": 2075.0,
    "score": 65,
    "rsi": 71.9,
-   "vol_ratio": 1.34,
+   "vol_ratio": 1.29,
    "target": 2207.79,
    "stoploss": 2008.6,
    "reasons": [
@@ -163,7 +163,7 @@
    "price": 13507.0,
    "score": 60,
    "rsi": 54.8,
-   "vol_ratio": 0.39,
+   "vol_ratio": 0.38,
    "target": 14452.51,
    "stoploss": 13034.24,
    "reasons": [
@@ -247,7 +247,7 @@
    "price": 12050.0,
    "score": 60,
    "rsi": 47.4,
-   "vol_ratio": 0.62,
+   "vol_ratio": 0.61,
    "target": 12825.36,
    "stoploss": 11662.32,
    "reasons": [
