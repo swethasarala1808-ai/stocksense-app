@@ -1,5 +1,5 @@
 {
- "updated": "21 Dec 2026, 04:27 PM IST",
+ "updated": "21 Dec 2026, 05:44 PM IST",
  "picks": [
   {
    "ticker": "HAL",
@@ -400,18 +400,6 @@
    "vol_ratio": 0.41,
    "target": 1216.12,
    "stoploss": 1064.44,
-   "reasons": [
-    "20-day average is above 50-day average"
-   ]
-  },
-  {
-   "ticker": "ONGC",
-   "price": 216.87,
-   "score": 15,
-   "rsi": 41.3,
-   "vol_ratio": 0.64,
-   "target": 226.44,
-   "stoploss": 212.09,
    "reasons": [
     "20-day average is above 50-day average"
    ]
