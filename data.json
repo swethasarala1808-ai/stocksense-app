@@ -1,5 +1,5 @@
 {
- "updated": "24 Dec 2026, 04:14 PM IST",
+ "updated": "24 Dec 2026, 05:22 PM IST",
  "picks": [
   {
    "ticker": "BEL",
@@ -351,18 +351,6 @@
    "vol_ratio": 0.55,
    "target": 1182.1,
    "stoploss": 1034.2,
-   "reasons": [
-    "20-day average is above 50-day average"
-   ]
-  },
-  {
-   "ticker": "BHARTIARTL",
-   "price": 1940.0,
-   "score": 15,
-   "rsi": 35.0,
-   "vol_ratio": 1.07,
-   "target": 2069.6,
-   "stoploss": 1875.2,
    "reasons": [
     "20-day average is above 50-day average"
    ]
