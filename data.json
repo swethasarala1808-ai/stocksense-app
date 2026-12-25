@@ -1,5 +1,5 @@
 {
- "updated": "25 Dec 2026, 04:23 PM IST",
+ "updated": "25 Dec 2026, 05:14 PM IST",
  "picks": [
   {
    "ticker": "BEL",
@@ -28,20 +28,6 @@
     "Price 859.80 above 50-day average 800.62 (uptrend)",
     "20-day average is above 50-day average",
     "RSI 56.4: healthy momentum, not overbought"
-   ]
-  },
-  {
-   "ticker": "ICICIBANK",
-   "price": 1630.0,
-   "score": 60,
-   "rsi": 52.8,
-   "vol_ratio": 0.67,
-   "target": 1720.95,
-   "stoploss": 1584.53,
-   "reasons": [
-    "Price 1630.00 above 50-day average 1549.76 (uptrend)",
-    "20-day average is above 50-day average",
-    "RSI 52.8: healthy momentum, not overbought"
    ]
   },
   {
