@@ -1,5 +1,5 @@
 {
- "updated": "01 Jan 2027, 05:02 PM IST",
+ "updated": "01 Jan 2027, 06:36 PM IST",
  "picks": [
   {
    "ticker": "BAJFINANCE",
@@ -279,6 +279,19 @@
    "reasons": [
     "Price 404.75 above 50-day average 402.03 (uptrend)",
     "20-day average is above 50-day average"
+   ]
+  },
+  {
+   "ticker": "TCS",
+   "price": 2506.0,
+   "score": 35,
+   "rsi": 48.8,
+   "vol_ratio": 0.43,
+   "target": 2705.57,
+   "stoploss": 2406.21,
+   "reasons": [
+    "20-day average is above 50-day average",
+    "RSI 48.8: healthy momentum, not overbought"
    ]
   },
   {
